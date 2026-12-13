@@ -1,5 +1,9 @@
 # HealthSphere AI
 
+## Live Demo
+
+[Open HealthSphere AI](https://health-sphere-ai-sbhr.onrender.com)
+
 A Streamlit-based healthcare organization and wellness tracking prototype with account authentication, a health profile, appointment management, medicine reminders, vitals charts, a medical-report vault, and an AI information assistant.
 
 > **Important:** This is an educational/prototype application, not a medical device or a substitute for professional medical care. Do not use it for diagnosis, emergency decisions, or storing real patient records until it has undergone an appropriate privacy, security, and clinical review.
